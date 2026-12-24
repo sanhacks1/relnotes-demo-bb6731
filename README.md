@@ -1,1 +1,3 @@
-# relnotes-demo-bb6731
+# relnotes-demo
+
+Works with relnotes-lib 4.1.0.
